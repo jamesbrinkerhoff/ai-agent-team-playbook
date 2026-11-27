@@ -178,3 +178,27 @@ A page builder's public page shows the published version, while the editor may h
 ## One record file per request stream
 
 Give each request channel one append-only record file. On the first day of a new channel, requests split across three files with overlapping lines, and every reader had to check all three.
+
+## An error is not a zero
+
+When a data source fails, such as a rejected key or a timeout, the report says "unreadable" and gives the error. It never prints 0. A daily report once showed zero sales for a day when the payment system could not be read at all, so a real sale could have been missed.
+
+## A rule without a check drifts back
+
+Two rules the owner approved, one for logging decisions the same day and one for a single request file, both broke within a week. Writing a rule into a role file was not enough. Put the check inside a routine that runs anyway, and have the weekly review count whether it held.
+
+## Start every edit from the live source
+
+Begin each change from what is live now: the current deployed version, a fresh clone or the host's production file list. An old local copy can be behind live, and a deploy from it would undo work that only exists live. Compare your copy with live before you edit, and record the live version id for rollback.
+
+## Stop means no remote writes
+
+When a brief says to stop until the owner's approval is confirmed, do local files and mocked tests only. That rules out uploading a new version at zero traffic, saving a draft in a live tool or editing DNS. Start those only once the owner's own words are quoted in the job.
+
+## Split long model jobs by page
+
+A long draft or review in one model call often stops at the output limit, and the rerun costs as much as the first try. Make one call per page or asset. If a call still stops on length, split the input again before you raise the limit.
+
+## Blank for the agent, fine for the owner, means a stale session
+
+When a web tool shows blank pages to the agent but works for the owner, the agent's browser session is usually stale. Clear that site's stored data, sign in fresh, and only then retry. Three retries on the same session over two days changed nothing.

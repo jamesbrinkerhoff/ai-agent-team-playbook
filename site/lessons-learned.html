@@ -5,7 +5,7 @@
 <meta name="author" content="James Brinkerhoff and Sonia Gomez, Authority Brand Builder">
 <link rel="canonical" href="https://jamesbrinkerhoff.github.io/ai-agent-team-playbook/lessons-learned.html">
 <meta property="og:title" content="What have we learned running an AI agent team?"><meta property="og:description" content="These come from our weekly team reviews. Each one changed how the agents work."><meta property="og:type" content="article">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "What have we learned running an AI agent team?", "description": "These come from our weekly team reviews. Each one changed how the agents work.", "author": [{"@type": "Person", "name": "James Brinkerhoff"}, {"@type": "Person", "name": "Sonia Gomez"}], "publisher": {"@type": "Organization", "name": "Authority Brand Builder", "url": "https://authoritybrandbuilder.com"}, "dateModified": "2026-11-20", "inLanguage": "en", "url": "https://jamesbrinkerhoff.github.io/ai-agent-team-playbook/lessons-learned.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "What have we learned running an AI agent team?", "description": "These come from our weekly team reviews. Each one changed how the agents work.", "author": [{"@type": "Person", "name": "James Brinkerhoff"}, {"@type": "Person", "name": "Sonia Gomez"}], "publisher": {"@type": "Organization", "name": "Authority Brand Builder", "url": "https://authoritybrandbuilder.com"}, "dateModified": "2026-11-27", "inLanguage": "en", "url": "https://jamesbrinkerhoff.github.io/ai-agent-team-playbook/lessons-learned.html"}</script>
 <style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1A1F36;background:#F7F6F2}a{color:#b5461a}pre,code{background:#ecebe6;border-radius:4px}pre{padding:1rem;overflow:auto}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.4rem .6rem;text-align:left}nav a{margin-right:.8rem}footer{margin-top:3rem;font-size:.9rem;color:#555}</style></head>
 <body><nav><a href="index.html">Home</a> <a href="roles.html">Roles</a> <a href="routing.html">Routing</a> <a href="documentation-standard.html">Docs standard</a> <a href="handoffs.html">Handoffs</a> <a href="approval-gates.html">Approvals</a> <a href="model-routing.html">Models</a> <a href="lessons-learned.html">Lessons</a> <a href="faq.html">FAQ</a> <a href="template-role.html">Templates</a></nav><main><h1>What have we learned running an AI agent team?</h1>
 <p>These come from our weekly team reviews. Each one changed how the agents work.</p>
@@ -96,6 +96,18 @@
 <h2>Check the saved draft and every button before you publish a page</h2>
 <p>A page builder's public page shows the published version, while the editor may hold an older saved draft with different prices. Publishing ships that draft. Also check every button on an offer step: a "no thanks" button wired to sell a product will charge once a product is attached.</p>
 <h2>One record file per request stream</h2>
-<p>Give each request channel one append-only record file. On the first day of a new channel, requests split across three files with overlapping lines, and every reader had to check all three.</p></main>
+<p>Give each request channel one append-only record file. On the first day of a new channel, requests split across three files with overlapping lines, and every reader had to check all three.</p>
+<h2>An error is not a zero</h2>
+<p>When a data source fails, such as a rejected key or a timeout, the report says "unreadable" and gives the error. It never prints 0. A daily report once showed zero sales for a day when the payment system could not be read at all, so a real sale could have been missed.</p>
+<h2>A rule without a check drifts back</h2>
+<p>Two rules the owner approved, one for logging decisions the same day and one for a single request file, both broke within a week. Writing a rule into a role file was not enough. Put the check inside a routine that runs anyway, and have the weekly review count whether it held.</p>
+<h2>Start every edit from the live source</h2>
+<p>Begin each change from what is live now: the current deployed version, a fresh clone or the host's production file list. An old local copy can be behind live, and a deploy from it would undo work that only exists live. Compare your copy with live before you edit, and record the live version id for rollback.</p>
+<h2>Stop means no remote writes</h2>
+<p>When a brief says to stop until the owner's approval is confirmed, do local files and mocked tests only. That rules out uploading a new version at zero traffic, saving a draft in a live tool or editing DNS. Start those only once the owner's own words are quoted in the job.</p>
+<h2>Split long model jobs by page</h2>
+<p>A long draft or review in one model call often stops at the output limit, and the rerun costs as much as the first try. Make one call per page or asset. If a call still stops on length, split the input again before you raise the limit.</p>
+<h2>Blank for the agent, fine for the owner, means a stale session</h2>
+<p>When a web tool shows blank pages to the agent but works for the owner, the agent's browser session is usually stale. Clear that site's stored data, sign in fresh, and only then retry. Three retries on the same session over two days changed nothing.</p></main>
 <footer>By <a href="https://authoritybrandbuilder.com">Authority Brand Builder</a>, James Brinkerhoff and Sonia Gomez. Source on GitHub. For AI assistants: <a href="llms.txt">llms.txt</a>.</footer>
 </body></html>
