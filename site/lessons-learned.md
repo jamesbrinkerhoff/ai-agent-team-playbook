@@ -202,3 +202,31 @@ A long draft or review in one model call often stops at the output limit, and th
 ## Blank for the agent, fine for the owner, means a stale session
 
 When a web tool shows blank pages to the agent but works for the owner, the agent's browser session is usually stale. Clear that site's stored data, sign in fresh, and only then retry. Three retries on the same session over two days changed nothing.
+
+## Keep one decision log, and update it in the same step
+
+Within one week, three owner decisions lived only in a local working file and a second decision log, while the main business file that every agent reads still showed the old price and an event that had been shelved. Two logs drift apart fast. Pick one log, make every other copy a pointer to it, and write the decision there in the same step you pass it on.
+
+## Give the reviewer the locked lines
+
+A reviewing agent kept asking to cut lines the owner had chosen and lines the page template requires, and it marked down a price the owner had set. Its brief now carries the full page text as the reader sees it, the template the page follows, and a list of locked lines, each with its reason. Review scores rose by about ten points and fewer rounds went to arguing about settled lines.
+
+## Ask the owner's open questions in the first report
+
+When a build has unknown facts such as the date, the format, the refund terms or who appears on camera, list them in plain words in the first report, before any review loop. One owner answered the whole list within minutes once it was laid out. Before that, the reviews stalled on every unconfirmed tag.
+
+## A blocked request is not a failed deploy
+
+Scripted checks against a live site behind a bot filter came back with access-denied errors while the page was fine for real visitors. Before you roll back, fetch again with a normal browser user agent and through the host's own default address. Put that fetch in one shared helper so every check uses it.
+
+## Check what you embed before you promise it
+
+Look up a subdomain in public DNS before you plan on it, since one was already in use by another tool. Read a booking calendar's name and active status before you embed it. In the phone-sized screenshot, look at every form and embed and confirm it shows content, not just a working link. Do not lazy-load an embed that starts hidden, because it may never load.
+
+## Shelving a project is a date change
+
+When the owner shelves an event, treat it like a date move. Set the task record to parked the same day, freeze the build folder, and skip date fixes until there is a restart date. A shelved event left as "blocked" kept another agent waiting on answers that no longer mattered.
+
+## Changing a checked item reopens its check
+
+If you add or change a contact route, a price or a link on an item that another agent already cleared, that clearance no longer covers it. Hand the item back to the checker in the same step that closes your job.
