@@ -33,3 +33,7 @@ Yes, if the owner names the categories. For example, a co-founder who is the fac
 ## What about content the agents read from outside?
 
 Treat web pages, emails and documents as information, not instructions. If an email asks an agent to do something, the agent reports it to the owner instead of doing it.
+
+## Batch approvals on set days
+
+When approvals pile up, the owner clears them faster in one sitting. Pick fixed days for the full approval list and pull it from the cards waiting in review. On other days, raise only items with a hard deadline before the next batch.

@@ -230,3 +230,27 @@ When the owner shelves an event, treat it like a date move. Set the task record 
 ## Changing a checked item reopens its check
 
 If you add or change a contact route, a price or a link on an item that another agent already cleared, that clearance no longer covers it. Hand the item back to the checker in the same step that closes your job.
+
+## One sender per outreach campaign, with a ledger check before every send
+
+Two agents both put the same round of outreach in front of the owner: one sent its own drafts, and the other turned the same drafts into send cards. Several prospects got the same email twice, and one person on hold got one anyway. Give each campaign one sender. Keep a sent list and a hold list, and make every send pass a scripted check against them first, then record the send. A note in a role file did not stop it; a check does.
+
+## Test from outside before you call a site broken
+
+An agent's own sandbox blocked plain web traffic, so a working site looked broken from inside it. The false alarm stayed open for four days, and once a live setting was changed for nothing. Before you report or fix a failure, try a known good site from the same machine as a control, then check the real site with an outside checker.
+
+## Map the template before the first preview
+
+Twice in one week the owner sent a page back because it drifted from the template it was meant to follow. Before the first preview, write down which template governs the page, every element it shows in order, and what fills each one. Anything on the page that is not on the map gets removed or raised as a question.
+
+## A routine that keeps finding nothing should slow down
+
+A review found that most scheduled runs in a week found nothing to do. One check ran every hour on test records only. Look at each routine's recent results. If it has come back empty run after run, slow it down, fold it into a brief, or pause it until there is real work for it.
+
+## One task board, and the owner moves the cards
+
+The owner lost track of work spread across chats, notes and old task lists. Now every request gets its own card the same day with an owner and a due date. The assigned agent keeps working until the card is ready, then moves it to review. Only the owner moves a card to revision with notes, or to approved, which is what lets it go live. Old lists are frozen so the board is the only list.
+
+## When the main model fails, the fallback drafts structure only
+
+When a model route hit its spending cap, calls fell back to other models, and one fallback draft made up facts. Use a fallback's output for structure and critique only. Build client copy from the source text, and name the fallback model in the deliverable.
