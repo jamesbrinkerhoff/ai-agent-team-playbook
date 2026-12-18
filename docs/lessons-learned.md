@@ -254,3 +254,19 @@ The owner lost track of work spread across chats, notes and old task lists. Now 
 ## When the main model fails, the fallback drafts structure only
 
 When a model route hit its spending cap, calls fell back to other models, and one fallback draft made up facts. Use a fallback's output for structure and critique only. Build client copy from the source text, and name the fallback model in the deliverable.
+
+## Verify unpublished drafts on the preview link with unique markers
+
+A browser worker silently failed to copy a new block twice and pasted an older file onto two different draft pages. Checking the live site did not catch it because unpublished drafts do not show up on live links. Put a short unique HTML comment marker inside every pasted block, fetch the platform's preview link right after saving, and check that the page's own marker is present and no other page's marker appears.
+
+## Check what is live before building from a task card
+
+Three jobs in four days started from task cards that were behind the real site or behind a newer terms draft. Before you write code or copy from a card, check the build record and fetch the live pages to confirm what is already published, then check the decision log and any terms drafts for newer rules. List any conflicts before you build.
+
+## Freeze copy on approval and cap review loops
+
+An automated review loop flip-flopped on wording for twelve rounds, and applying optional suggestions after a passing review dropped the score back below passing. Once a reviewer returns a pass, apply only the required fixes, skip optional nits, and freeze the text. If scores swing back and forth for three rounds with no new required defects, stop the loop and hand the open nits to a human or lead agent.
+
+## Gate every page on real desktop and mobile screenshots before owner review
+
+An incomplete page reached the owner without mobile checks or required checkout visuals. Before any customer-facing page goes to the owner for review, a second agent opens the real preview on both desktop and mobile viewports, takes screenshots, and checks every section against the governing template and checklist. Anything that fails stays off the owner's desk until it passes.
