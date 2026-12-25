@@ -270,3 +270,23 @@ An automated review loop flip-flopped on wording for twelve rounds, and applying
 ## Gate every page on real desktop and mobile screenshots before owner review
 
 An incomplete page reached the owner without mobile checks or required checkout visuals. Before any customer-facing page goes to the owner for review, a second agent opens the real preview on both desktop and mobile viewports, takes screenshots, and checks every section against the governing template and checklist. Anything that fails stays off the owner's desk until it passes.
+
+## Write the lesson down the same day the owner sends work back
+
+One agent had a video edit sent back twice and a thumbnail sent back once in the same week, and wrote no proposal for any of them. The same notes came back because nothing in its rules changed. When the owner or a teammate changes a draft, compare both versions, write the missing rule as one sentence, and add it to the agent's proposals the same day.
+
+## An approved change is not done until it is applied and logged
+
+Six proposals were approved one Friday and still showed as waiting a week later. Nobody had applied them, and nobody checked. After approving a change, name who applies it. At the next review, check the applied log, and chase any approved change that is missing from it.
+
+## After a wording change that applies everywhere, scan every live site
+
+A wording rule meant for every page was fixed on the page named in the ticket, while another site kept the old wording for weeks. An approved fix for the same pages also sat unshipped. When a rule changes wording everywhere, search the live pages of every site for the old text, and ship every match, plus any approved fix still waiting, in one deploy.
+
+## Close every tag inside each page block
+
+A page builder split one layout across two custom HTML blocks, and an open tag in one block was closed in the next. The page then showed its whole bottom half twice. Keep each custom HTML block self-contained, close every tag inside the same block, and check the tag balance before saving.
+
+## A planned event is not a data source until people sign up
+
+A review named an upcoming event as its first source of run data two weeks in a row. The event had no real sign-ups. Before planning around an event, check the real sign-up count a few days ahead.
