@@ -30,6 +30,10 @@ The one that hurt us: a model ran out of output tokens while it was still planni
 
 A second one: the router reported success on answers the model had cut off at the token limit. A success code is not proof the output is complete. Check the end of every long output, count the items you asked for, and treat an answer that stopped at the limit as a failure.
 
+## What happens when the required login fails?
+
+We moved Claude and Codex work to subscription logins and stopped using the paid API keys for it. Before that change, an expired subscription login led one agent to rerun many reviews through the paid router. Now the agent checks the login first. If the login is missing or expired, or a subscription limit is reached, the agent stops and tells its lead. It does not switch to a paid fallback unless the owner allows it.
+
 ## How should agents log model use?
 
 One fixed name per agent, and one name for tests. If an agent logs under two names, its costs look split and you cannot compare agents.

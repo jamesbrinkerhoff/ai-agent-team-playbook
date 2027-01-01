@@ -290,3 +290,23 @@ A page builder split one layout across two custom HTML blocks, and an open tag i
 ## A planned event is not a data source until people sign up
 
 A review named an upcoming event as its first source of run data two weeks in a row. The event had no real sign-ups. Before planning around an event, check the real sign-up count a few days ahead.
+
+## Replace the old instruction when a rule changes
+
+An owner told a video editor that an edit was too choppy and asked for natural pauses. The editing guide still said to remove every short pause, including breaths, and the calmer version sat marked as waiting for approval. When a rule changes, edit or mark the old instruction in the same pass, and update any automated check that enforces the old one.
+
+## Apply one limit to every routine that does the same work
+
+One weekly routine stopped adding prospects when enough names were already waiting. A daily research routine had no such limit and kept adding names that nobody could use. When a limit exists for one kind of work, write it into every routine that does that work.
+
+## Get one finished item approved before making the whole batch
+
+A video editor made several ads, then the owner changed the pacing and the caption style, and the editor had to rebuild the ads. When the style is new or uncertain, finish one item, get the owner's approval, and then make the rest to that standard.
+
+## Any owner decision with a firm date can restart parked work
+
+A parked presentation was set to restart only when one of two named people confirmed a date. The business owner then set a firm date, and the work stayed parked for several days. A parked task restarts when any owner decision sets a firm date. When the date moves, check images, notes and supporting files as well as the main text.
+
+## Name the agent behind every piece of work
+
+An owner sent several corrections to a web page and to some generated images, but no agent log said who made them. Each finished piece of work gets a log line from the agent that made it, so a later correction reaches the right agent.
